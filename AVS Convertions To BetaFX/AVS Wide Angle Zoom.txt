@@ -13,9 +13,9 @@
 float t = clamp(kFloat0, 0.0f, 100.0f) * 0.01f;   // perspective 0..1
 
 // ---- tweakables ----
-float bulgeAmt   = 0.60f * t;   // bulge strength: center magnified up to
+float bulgeAmt   = 0.3875f * t;   // bulge strength: center magnified up to
                                 // 1/(1-bulgeAmt) = 2.5x at perspective 100
-float bulgeSize  = 0.50f;       // bulge half-size, as a fraction of the
+float bulgeSize  = 0.52f;       // bulge half-size, as a fraction of the
                                 // back wall's half-size
 float bulgeSquare = 10.0f;      // bulge shape: 2 = oval, 4 = rounded
                                 // rectangle, 8+ = nearly square corners
